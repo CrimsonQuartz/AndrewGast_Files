@@ -1,0 +1,16 @@
+E:\IS_166\C# Projects\LetterCode\LetterCode\bin\Debug\net6.0-windows\LetterCode.exe
+E:\IS_166\C# Projects\LetterCode\LetterCode\bin\Debug\net6.0-windows\LetterCode.deps.json
+E:\IS_166\C# Projects\LetterCode\LetterCode\bin\Debug\net6.0-windows\LetterCode.runtimeconfig.json
+E:\IS_166\C# Projects\LetterCode\LetterCode\bin\Debug\net6.0-windows\LetterCode.dll
+E:\IS_166\C# Projects\LetterCode\LetterCode\bin\Debug\net6.0-windows\LetterCode.pdb
+E:\IS_166\C# Projects\LetterCode\LetterCode\obj\Debug\net6.0-windows\LetterCode.Form1.resources
+E:\IS_166\C# Projects\LetterCode\LetterCode\obj\Debug\net6.0-windows\LetterCode.csproj.GenerateResource.cache
+E:\IS_166\C# Projects\LetterCode\LetterCode\obj\Debug\net6.0-windows\LetterCode.GeneratedMSBuildEditorConfig.editorconfig
+E:\IS_166\C# Projects\LetterCode\LetterCode\obj\Debug\net6.0-windows\LetterCode.AssemblyInfoInputs.cache
+E:\IS_166\C# Projects\LetterCode\LetterCode\obj\Debug\net6.0-windows\LetterCode.AssemblyInfo.cs
+E:\IS_166\C# Projects\LetterCode\LetterCode\obj\Debug\net6.0-windows\LetterCode.csproj.CoreCompileInputs.cache
+E:\IS_166\C# Projects\LetterCode\LetterCode\obj\Debug\net6.0-windows\LetterCode.dll
+E:\IS_166\C# Projects\LetterCode\LetterCode\obj\Debug\net6.0-windows\refint\LetterCode.dll
+E:\IS_166\C# Projects\LetterCode\LetterCode\obj\Debug\net6.0-windows\LetterCode.pdb
+E:\IS_166\C# Projects\LetterCode\LetterCode\obj\Debug\net6.0-windows\LetterCode.genruntimeconfig.cache
+E:\IS_166\C# Projects\LetterCode\LetterCode\obj\Debug\net6.0-windows\ref\LetterCode.dll
